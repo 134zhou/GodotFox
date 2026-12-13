@@ -1,0 +1,117 @@
+{
+  "skeleton": "niangao-v1",
+  "slot": "shoes",
+  "style": "peach_tea",
+  "physics": {
+    "rate": 10,
+    "slide": 16
+  },
+  "pieces": [
+    {
+      "id": "sole-r",
+      "image": "sole-r.png",
+      "z": 26,
+      "size": [
+        102,
+        33
+      ],
+      "kind": "fixed",
+      "binding": {
+        "part": "leg-r",
+        "bone": "Ankle",
+        "point": [
+          42,
+          -54
+        ],
+        "instep": [
+          10.0,
+          90.0
+        ],
+        "ball": [
+          -4.0,
+          104.0
+        ]
+      }
+    },
+    {
+      "id": "sole-l",
+      "image": "sole-l.png",
+      "z": 26,
+      "size": [
+        101,
+        33
+      ],
+      "kind": "fixed",
+      "binding": {
+        "part": "leg-l",
+        "bone": "Ankle",
+        "point": [
+          63,
+          -54
+        ],
+        "instep": [
+          10.0,
+          90.0
+        ],
+        "ball": [
+          -4.0,
+          104.0
+        ]
+      }
+    },
+    {
+      "id": "r",
+      "image": "r.png",
+      "z": 30,
+      "size": [
+        108,
+        121
+      ],
+      "kind": "fixed",
+      "binding": {
+        "part": "leg-r",
+        "bone": "Ankle",
+        "point": [
+          48,
+          34
+        ],
+        "instep": [
+          16.0,
+          96.0
+        ],
+        "ball": [
+          2.0,
+          110.0
+        ],
+        "rim": 1376
+      }
+    },
+    {
+      "id": "l",
+      "image": "l.png",
+      "z": 30,
+      "size": [
+        108,
+        121
+      ],
+      "kind": "fixed",
+      "binding": {
+        "part": "leg-l",
+        "bone": "Ankle",
+        "point": [
+          63,
+          34
+        ],
+        "instep": [
+          10.0,
+          90.0
+        ],
+        "ball": [
+          -4.0,
+          104.0
+        ],
+        "rim": 1376
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "skeleton": "niangao-v1",
+  "slot": "sock_right",
+  "style": "cocoa_short",
+  "physics": {
+    "rate": 8,
+    "slide": 19
+  },
+  "pieces": [
+    {
+      "id": "sock_right",
+      "image": "sock_right.png",
+      "z": 20,
+      "size": [
+        100,
+        215
+      ],
+      "kind": "fixed",
+      "binding": {
+        "part": "leg-r",
+        "bone": "Ankle",
+        "point": [
+          49,
+          171
+        ]
+      }
+    }
+  ]
+}

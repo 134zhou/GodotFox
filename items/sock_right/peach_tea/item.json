@@ -1,0 +1,29 @@
+{
+  "skeleton": "niangao-v1",
+  "slot": "sock_right",
+  "style": "peach_tea",
+  "physics": {
+    "rate": 10,
+    "slide": 16
+  },
+  "pieces": [
+    {
+      "id": "sock_right",
+      "image": "sock_right.png",
+      "z": 20,
+      "size": [
+        115,
+        313
+      ],
+      "kind": "fixed",
+      "binding": {
+        "part": "leg-r",
+        "bone": "Ankle",
+        "point": [
+          57,
+          226
+        ]
+      }
+    }
+  ]
+}

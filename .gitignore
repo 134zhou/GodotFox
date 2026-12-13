@@ -1,0 +1,19 @@
+/.godot/
+/NVIDIA Corporation/
+/checks/*
+!/checks/.gdignore
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+/native/**/build/
+/native/**/cmake-build-*/
+/.vscode/
+/.idea/
+/.codex/

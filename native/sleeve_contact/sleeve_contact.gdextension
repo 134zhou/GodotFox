@@ -1,0 +1,6 @@
+[configuration]
+entry_symbol = "sleeve_contact_init"
+compatibility_minimum = "4.5"
+
+[libraries]
+windows.x86_64 = "res://native/sleeve_contact/sleeve_contact.dll"

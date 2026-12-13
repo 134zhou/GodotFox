@@ -1,0 +1,119 @@
+{
+  "skeleton": "niangao-v1",
+  "slot": "top",
+  "style": "niangaohu",
+  "physics": {
+    "rate": 12,
+    "slide": 25
+  },
+  "pieces": [
+    {
+      "id": "lining-l",
+      "image": "lining-l.png",
+      "z": 44,
+      "size": [
+        107,
+        62
+      ],
+      "kind": "sleeve",
+      "binding": {
+        "part": "arm-l",
+        "bone": "Wrist",
+        "point": [
+          82,
+          42
+        ]
+      }
+    },
+    {
+      "id": "lining-r",
+      "image": "lining-r.png",
+      "z": 44,
+      "size": [
+        115,
+        62
+      ],
+      "kind": "sleeve",
+      "binding": {
+        "part": "arm-r",
+        "bone": "Wrist",
+        "point": [
+          44.5,
+          39.5
+        ]
+      }
+    },
+    {
+      "id": "bodice",
+      "image": "bodice.png",
+      "z": 62,
+      "size": [
+        214,
+        232
+      ],
+      "kind": "fixed",
+      "binding": {
+        "part": "torso",
+        "bone": "Chest",
+        "point": [
+          107,
+          93
+        ]
+      }
+    },
+    {
+      "id": "bow",
+      "image": "bow.png",
+      "z": 64,
+      "size": [
+        140,
+        87
+      ],
+      "kind": "bow",
+      "binding": {
+        "part": "torso",
+        "bone": "Chest",
+        "point": [
+          70,
+          73
+        ]
+      }
+    },
+    {
+      "id": "sleeve-l",
+      "image": "sleeve-l.png",
+      "z": 61,
+      "size": [
+        213,
+        329
+      ],
+      "kind": "sleeve",
+      "binding": {
+        "part": "arm-l",
+        "bone": "Wrist",
+        "point": [
+          188,
+          309
+        ]
+      }
+    },
+    {
+      "id": "sleeve-r",
+      "image": "sleeve-r.png",
+      "z": 61,
+      "size": [
+        221,
+        324
+      ],
+      "kind": "sleeve",
+      "binding": {
+        "part": "arm-r",
+        "bone": "Wrist",
+        "point": [
+          44.5,
+          301.5
+        ]
+      }
+    }
+  ]
+}

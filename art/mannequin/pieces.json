@@ -1,0 +1,171 @@
+{
+  "leg-r": {
+    "position": [
+      398,
+      806
+    ],
+    "z": 10
+  },
+  "skin-leg-r": {
+    "position": [
+      398,
+      806
+    ],
+    "z": 10
+  },
+  "leg-l": {
+    "position": [
+      498,
+      806
+    ],
+    "z": 10
+  },
+  "skin-leg-l": {
+    "position": [
+      498,
+      806
+    ],
+    "z": 10
+  },
+  "torso": {
+    "position": [
+      381,
+      414
+    ],
+    "z": 40
+  },
+  "arm-r": {
+    "position": [
+      221,
+      477
+    ],
+    "z": 48
+  },
+  "skin-arm-r": {
+    "position": [
+      221,
+      477
+    ],
+    "z": 48
+  },
+  "hand-relax-r": {
+    "position": [
+      145,
+      775
+    ],
+    "z": 52
+  },
+  "skin-hand-relax-r": {
+    "position": [
+      145,
+      775
+    ],
+    "z": 52
+  },
+  "hand-palm-r": {
+    "position": [
+      132,
+      775
+    ],
+    "z": 52
+  },
+  "skin-hand-palm-r": {
+    "position": [
+      132,
+      775
+    ],
+    "z": 52
+  },
+  "arm-l": {
+    "position": [
+      582,
+      477
+    ],
+    "z": 48
+  },
+  "skin-arm-l": {
+    "position": [
+      582,
+      477
+    ],
+    "z": 48
+  },
+  "hand-relax-l": {
+    "position": [
+      726,
+      775
+    ],
+    "z": 52
+  },
+  "skin-hand-relax-l": {
+    "position": [
+      726,
+      775
+    ],
+    "z": 52
+  },
+  "hand-palm-l": {
+    "position": [
+      726,
+      775
+    ],
+    "z": 52
+  },
+  "skin-hand-palm-l": {
+    "position": [
+      726,
+      775
+    ],
+    "z": 52
+  },
+  "ear-base-r": {
+    "position": [
+      299,
+      15
+    ],
+    "z": 60,
+    "binding": {
+      "part": "ear-r",
+      "root": [
+        83,
+        140
+      ],
+      "tip": [
+        14,
+        2
+      ]
+    }
+  },
+  "ear-base-l": {
+    "position": [
+      557,
+      15
+    ],
+    "z": 60,
+    "binding": {
+      "part": "ear-l",
+      "root": [
+        67,
+        140
+      ],
+      "tip": [
+        136,
+        2
+      ]
+    }
+  },
+  "head": {
+    "position": [
+      354,
+      95
+    ],
+    "z": 65
+  },
+  "features": {
+    "position": [
+      403,
+      301
+    ],
+    "z": 66
+  }
+}

@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.22)
+project(sleeve_contact LANGUAGES CXX)
+set(GODOTCPP_BUILD_PROFILE "${CMAKE_CURRENT_SOURCE_DIR}/profile.json" CACHE FILEPATH "")
+add_subdirectory("${GODOT_CPP}" godot-cpp)
+add_library(sleeve_contact SHARED sleeve_contact.cpp)
+target_link_libraries(sleeve_contact PRIVATE godot::cpp)
+target_compile_features(sleeve_contact PRIVATE cxx_std_17)
+set_target_properties(sleeve_contact PROPERTIES PREFIX "" RUNTIME_OUTPUT_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}" LIBRARY_OUTPUT_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}")

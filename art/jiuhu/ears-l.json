@@ -1,0 +1,14 @@
+{
+  "image": "ears-l.png",
+  "binding": {
+    "part": "ear-l",
+    "root": [
+      56,
+      135
+    ],
+    "tip": [
+      119,
+      2
+    ]
+  }
+}

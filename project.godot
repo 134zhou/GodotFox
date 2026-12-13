@@ -1,0 +1,16 @@
+config_version=5
+[application]
+config/name="酒狐与年糕狐 Godot 样机"
+run/main_scene="res://player.tscn"
+[display]
+window/size/viewport_width=640
+window/size/viewport_height=960
+window/stretch/mode="canvas_items"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.82, 0.86, 0.88, 1)
+
+[physics]
+3d/physics_engine="Jolt Physics"
+common/physics_ticks_per_second=120
+jolt_physics_3d/simulation/soft_body_point_radius=0.004

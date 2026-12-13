@@ -1,0 +1,317 @@
+[gd_scene format=3]
+[ext_resource type="Texture2D" path="res://art/niangaohu/tail.png" id="1"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/back_hair-l.png" id="2"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/back_hair-r.png" id="3"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/leg-l.png" id="7"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/leg-r.png" id="8"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/torso.png" id="29"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/arm-l.png" id="36"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/arm-r.png" id="37"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/hand-fist-l.png" id="38"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/hand-fist-r.png" id="39"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/hand-palm-l.png" id="40"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/hand-palm-r.png" id="41"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/hand-relax-l.png" id="42"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/hand-relax-r.png" id="43"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/crown_hair.png" id="59"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/ears-l.png" id="60"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/ears-r.png" id="61"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/face.png" id="64"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/eyewhite-l.png" id="65"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/eyewhite-r.png" id="66"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/irides-l.png" id="67"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/irides-r.png" id="68"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/lowereye-l.png" id="69"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/lowereye-r.png" id="70"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/eyelash-l.png" id="71"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/eyelash-r.png" id="72"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/mouth_open.png" id="73"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/tongue.png" id="74"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/lower_lip_line.png" id="75"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/mouth_close.png" id="76"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/side_hair-l.png" id="77"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/side_hair-r.png" id="78"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/front_hair.png" id="81"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/bell-l.png" id="82"]
+[ext_resource type="Texture2D" path="res://art/niangaohu/bell-r.png" id="83"]
+
+[node name="Layers" type="Node2D"]
+[node name="Layer00" type="Sprite2D" parent="."]
+z_index = 0
+position = Vector2(466, 879)
+centered = false
+visible = true
+texture = ExtResource("1")
+metadata/layer_name = "tail"
+
+[node name="Layer01" type="Sprite2D" parent="."]
+z_index = 2
+position = Vector2(610, 365)
+centered = false
+visible = true
+texture = ExtResource("2")
+metadata/layer_name = "back hair-l"
+
+[node name="Layer02" type="Sprite2D" parent="."]
+z_index = 2
+position = Vector2(275, 365)
+centered = false
+visible = true
+texture = ExtResource("3")
+metadata/layer_name = "back hair-r"
+
+[node name="Layer06" type="Sprite2D" parent="."]
+z_index = 10
+position = Vector2(512, 838)
+centered = false
+visible = true
+texture = ExtResource("7")
+metadata/layer_name = "leg-l"
+
+[node name="Layer07" type="Sprite2D" parent="."]
+z_index = 10
+position = Vector2(385, 838)
+centered = false
+visible = true
+texture = ExtResource("8")
+metadata/layer_name = "leg-r"
+
+[node name="Layer28" type="Sprite2D" parent="."]
+z_index = 40
+position = Vector2(405, 440)
+centered = false
+visible = true
+texture = ExtResource("29")
+metadata/layer_name = "torso"
+
+[node name="Layer35" type="Sprite2D" parent="."]
+z_index = 48
+position = Vector2(595, 490)
+centered = false
+visible = true
+texture = ExtResource("36")
+metadata/layer_name = "arm-l"
+
+[node name="Layer36" type="Sprite2D" parent="."]
+z_index = 48
+position = Vector2(199, 490)
+centered = false
+visible = true
+texture = ExtResource("37")
+metadata/layer_name = "arm-r"
+
+[node name="Layer37" type="Sprite2D" parent="."]
+z_index = 52
+position = Vector2(773, 795)
+centered = false
+visible = false
+texture = ExtResource("38")
+metadata/layer_name = "hand-fist-l"
+
+[node name="Layer38" type="Sprite2D" parent="."]
+z_index = 52
+position = Vector2(166, 795)
+centered = false
+visible = false
+texture = ExtResource("39")
+metadata/layer_name = "hand-fist-r"
+
+[node name="Layer39" type="Sprite2D" parent="."]
+z_index = 52
+position = Vector2(775, 793)
+centered = false
+visible = false
+texture = ExtResource("40")
+metadata/layer_name = "hand-palm-l"
+
+[node name="Layer40" type="Sprite2D" parent="."]
+z_index = 52
+position = Vector2(140, 793)
+centered = false
+visible = false
+texture = ExtResource("41")
+metadata/layer_name = "hand-palm-r"
+
+[node name="Layer41" type="Sprite2D" parent="."]
+z_index = 52
+position = Vector2(746, 790)
+centered = false
+visible = true
+texture = ExtResource("42")
+metadata/layer_name = "hand-relax-l"
+
+[node name="Layer42" type="Sprite2D" parent="."]
+z_index = 52
+position = Vector2(147, 790)
+centered = false
+visible = true
+texture = ExtResource("43")
+metadata/layer_name = "hand-relax-r"
+
+[node name="Layer58" type="Sprite2D" parent="."]
+z_index = 79
+position = Vector2(270, 93)
+centered = false
+visible = true
+texture = ExtResource("59")
+metadata/layer_name = "crown hair"
+
+[node name="Layer59" type="Sprite2D" parent="."]
+z_index = 80
+position = Vector2(571, 14)
+centered = false
+visible = true
+texture = ExtResource("60")
+metadata/layer_name = "ears-l"
+
+[node name="Layer60" type="Sprite2D" parent="."]
+z_index = 80
+position = Vector2(299, 14)
+centered = false
+visible = true
+texture = ExtResource("61")
+metadata/layer_name = "ears-r"
+
+[node name="Layer63" type="Sprite2D" parent="."]
+z_index = 82
+position = Vector2(369, 213)
+centered = false
+visible = true
+texture = ExtResource("64")
+metadata/layer_name = "face"
+
+[node name="Layer64" type="Sprite2D" parent="."]
+z_index = 84
+position = Vector2(537, 331)
+centered = false
+visible = true
+texture = ExtResource("65")
+metadata/layer_name = "eyewhite-l"
+
+[node name="Layer65" type="Sprite2D" parent="."]
+z_index = 84
+position = Vector2(405, 331)
+centered = false
+visible = true
+texture = ExtResource("66")
+metadata/layer_name = "eyewhite-r"
+
+[node name="Layer66" type="Sprite2D" parent="."]
+z_index = 86
+position = Vector2(539, 336)
+centered = false
+visible = true
+texture = ExtResource("67")
+metadata/layer_name = "irides-l"
+
+[node name="Layer67" type="Sprite2D" parent="."]
+z_index = 86
+position = Vector2(425, 336)
+centered = false
+visible = true
+texture = ExtResource("68")
+metadata/layer_name = "irides-r"
+
+[node name="Layer68" type="Sprite2D" parent="."]
+z_index = 88
+position = Vector2(542, 370)
+centered = false
+visible = true
+texture = ExtResource("69")
+metadata/layer_name = "lowereye-l"
+
+[node name="Layer69" type="Sprite2D" parent="."]
+z_index = 88
+position = Vector2(429, 370)
+centered = false
+visible = true
+texture = ExtResource("70")
+metadata/layer_name = "lowereye-r"
+
+[node name="Layer70" type="Sprite2D" parent="."]
+z_index = 90
+position = Vector2(534, 322)
+centered = false
+visible = true
+texture = ExtResource("71")
+metadata/layer_name = "eyelash-l"
+
+[node name="Layer71" type="Sprite2D" parent="."]
+z_index = 90
+position = Vector2(393, 322)
+centered = false
+visible = true
+texture = ExtResource("72")
+metadata/layer_name = "eyelash-r"
+
+[node name="Layer72" type="Sprite2D" parent="."]
+z_index = 92
+position = Vector2(485, 406)
+centered = false
+visible = false
+texture = ExtResource("73")
+metadata/layer_name = "mouth open"
+
+[node name="Layer73" type="Sprite2D" parent="."]
+z_index = 94
+position = Vector2(492, 415)
+centered = false
+visible = false
+texture = ExtResource("74")
+metadata/layer_name = "tongue"
+
+[node name="Layer74" type="Sprite2D" parent="."]
+z_index = 96
+position = Vector2(485, 407)
+centered = false
+visible = false
+texture = ExtResource("75")
+metadata/layer_name = "lower lip line"
+
+[node name="Layer75" type="Sprite2D" parent="."]
+z_index = 98
+position = Vector2(483, 403)
+centered = false
+visible = true
+texture = ExtResource("76")
+metadata/layer_name = "mouth close"
+
+[node name="Layer76" type="Sprite2D" parent="."]
+z_index = 100
+position = Vector2(569, 275)
+centered = false
+visible = true
+texture = ExtResource("77")
+metadata/layer_name = "side hair-l"
+
+[node name="Layer77" type="Sprite2D" parent="."]
+z_index = 100
+position = Vector2(274, 274)
+centered = false
+visible = true
+texture = ExtResource("78")
+metadata/layer_name = "side hair-r"
+
+[node name="Layer80" type="Sprite2D" parent="."]
+z_index = 102
+position = Vector2(280, 153)
+centered = false
+visible = true
+texture = ExtResource("81")
+metadata/layer_name = "front hair"
+
+[node name="Layer81" type="Sprite2D" parent="."]
+z_index = 103
+position = Vector2(665, 272)
+centered = false
+visible = true
+texture = ExtResource("82")
+metadata/layer_name = "bell-l"
+
+[node name="Layer82" type="Sprite2D" parent="."]
+z_index = 103
+position = Vector2(268, 271)
+centered = false
+visible = true
+texture = ExtResource("83")
+metadata/layer_name = "bell-r"

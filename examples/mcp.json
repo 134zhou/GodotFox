@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "godotfox": {
+      "command": "<PYTHON_EXE>",
+      "args": [
+        "<PROJECT_DIR>/mcp_server.py"
+      ],
+      "env": {
+        "GODOT_BIN": "<GODOT_EXE>",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

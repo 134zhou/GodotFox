@@ -1,0 +1,29 @@
+{
+  "skeleton": "niangao-v1",
+  "slot": "sock_left",
+  "style": "niangaohu",
+  "physics": {
+    "rate": 12,
+    "slide": 25
+  },
+  "pieces": [
+    {
+      "id": "sock_left",
+      "image": "sock_left.png",
+      "z": 20,
+      "size": [
+        107,
+        200
+      ],
+      "kind": "fixed",
+      "binding": {
+        "part": "leg-l",
+        "bone": "Ankle",
+        "point": [
+          56,
+          156
+        ]
+      }
+    }
+  ]
+}
